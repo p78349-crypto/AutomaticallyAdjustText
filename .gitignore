@@ -1,0 +1,22 @@
+# Only explicitly listed application files are eligible for publication.
+/*
+!/.gitignore
+!/LICENSE
+!/README.md
+!/README.ko.md
+!/requirements.txt
+!/run_app.bat
+!/run_app_hidden.vbs
+!/src/
+!/src/__init__.py
+!/src/citations.py
+!/src/i18n.py
+!/src/i18n_data.py
+!/src/phrase_breakdown.py
+!/src/project_io.py
+!/src/text_formatter.py
+!/src/theme.py
+!/src/tts_engine.py
+!/src/ui_app.py
+!/tests/
+!/tests/test_*.py
