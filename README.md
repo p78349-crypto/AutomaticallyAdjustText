@@ -1,4 +1,4 @@
-# AutomaticallyAdjustText v0.2
+# AutomaticallyAdjustText v0.3
 
 [한국어 문서 (Korean)](./README.ko.md)
 

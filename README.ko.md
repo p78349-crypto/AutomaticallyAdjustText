@@ -1,4 +1,4 @@
-# AutomaticallyAdjustText v0.2
+# AutomaticallyAdjustText v0.3
 
 AI 음성(TTS) 생성 시 자연스러운 어감과 호흡으로 읽히도록 원고·대본 문장을 자동 조절하고, 속도/휴지(`ms`)를 맞춰 즉시 TTS 미리듣기까지 할 수 있는 경량 Python GUI 도구입니다.
 
