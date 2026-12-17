@@ -1,4 +1,5 @@
 import json
+import sys
 import tkinter as tk
 from tkinter import ttk, filedialog, messagebox
 from pathlib import Path
@@ -18,7 +19,11 @@ from src.i18n import (
 )
 from src.theme import THEMES, RoundedButton, apply_ttk_theme
 
-SETTINGS_FILE = Path(__file__).resolve().parents[1] / "settings.json"
+SETTINGS_FILE = (
+    Path(sys.executable).resolve().parent / "settings.json"
+    if getattr(sys, "frozen", False)
+    else Path(__file__).resolve().parents[1] / "settings.json"
+)
 
 
 class App(tk.Tk):

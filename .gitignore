@@ -5,6 +5,9 @@
 !/README.md
 !/README.ko.md
 !/requirements.txt
+!/main.py
+!/packaging_aat/
+!/packaging_aat/build.ps1
 !/run_app.bat
 !/run_app_hidden.vbs
 !/src/
